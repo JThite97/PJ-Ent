@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | PJ Enterprise - 17+ Years of Industrial Excellence</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        pjBlue: '#1B365D',
+                        pjOrange: '#F97316',
+                        pjNeutral: '#F3F4F6'
+                    },
+                }
+            }
+        }
+    </script>
+</head>
+
+<body class="bg-white">
+
+    <!-- Top Info Bar -->
+    <div class="bg-pjBlue text-white py-2 px-4 text-sm hidden md:block">
+        <div class="container mx-auto flex justify-between items-center">
+            <div class="flex items-center space-x-6">
+                <span><i class="fas fa-phone-alt text-pjOrange mr-2"></i>+91 99798 56997</span>
+                <span><i class="fas fa-map-marker-alt text-pjOrange mr-2"></i>GIDC Makarpura, Vadodara</span>
+            </div>
+            <div class="flex items-center space-x-4">
+                <a href="contact.html" class="hover:text-pjOrange transition">Technical Consultation</a>
+                <span class="text-gray-400">|</span>
+                <a href="resources.html" class="hover:text-pjOrange transition">Downloads</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Navigation -->
+    <header class="sticky top-0 z-50 glass-nav transition-all duration-300 py-4">
+        <nav class="container mx-auto px-4 flex justify-between items-center">
+            <div class="flex items-center">
+                <a href="index.html" class="text-2xl font-bold text-pjBlue">
+                    PJ<span class="text-pjOrange">ENTERPRISE</span>
+                </a>
+            </div>
+
+            <!-- Desktop Menu -->
+            <div class="hidden lg:flex items-center space-x-8 font-medium">
+                <a href="index.html" class="nav-link text-gray-600 hover:text-pjBlue">Home</a>
+                <a href="about.html" class="nav-link text-gray-600 hover:text-pjBlue">About Us</a>
+                <a href="category.html" class="nav-link text-gray-600 hover:text-pjBlue">Products</a>
+                <a href="industry-solution.html" class="nav-link text-gray-600 hover:text-pjBlue">Industries</a>
+                <a href="resources.html" class="nav-link text-gray-600 hover:text-pjBlue">Resources</a>
+                <a href="contact.html" class="nav-link text-gray-600 hover:text-pjBlue">Contact</a>
+            </div>
+
+            <div class="flex items-center space-x-4">
+                <a href="tel:+919979856997" class="md:hidden text-pjBlue text-xl">
+                    <i class="fas fa-phone-alt"></i>
+                </a>
+                <a href="contact.html"
+                    class="bg-pjOrange text-white px-6 py-2.5 rounded-md font-semibold hover:bg-orange-600 transition shadow-md whitespace-nowrap">
+                    Request a Quote
+                </a>
+                <button class="lg:hidden text-pjBlue text-2xl focus:outline-none">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Mobile Navigation Menu Overlay -->
+    <div id="mobile-menu"
+        class="fixed inset-0 z-[60] bg-pjBlue translate-x-full transition-transform duration-300 lg:hidden">
+        <div class="flex flex-col h-full p-8">
+            <div class="flex justify-between items-center mb-16">
+                <div class="text-2xl font-bold text-white">PJ<span class="text-pjOrange">ENTERPRISE</span></div>
+                <button id="close-mobile-menu" class="text-white text-3xl focus:outline-none">&times;</button>
+            </div>
+            <nav class="flex flex-col space-y-8 text-2xl font-bold text-white">
+                <a href="index.html" class="hover:text-pjOrange transition">Home</a>
+                <a href="about.html" class="hover:text-pjOrange transition">About Us</a>
+                <a href="category.html" class="hover:text-pjOrange transition">Products</a>
+                <a href="industry-solution.html" class="hover:text-pjOrange transition">Industries</a>
+                <a href="resources.html" class="hover:text-pjOrange transition">Resources</a>
+                <a href="contact.html" class="hover:text-pjOrange transition">Contact</a>
+            </nav>
+            <div class="mt-auto pb-10">
+                <p class="text-gray-400 text-sm mb-4">Urgent Inquiries:</p>
+                <a href="tel:+919979856997" class="text-pjOrange text-2xl font-bold">+91 99798 56997</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Hero -->
+    <section class="relative py-32 bg-pjBlue overflow-hidden">
+        <div class="absolute inset-0 opacity-20">
+            <img src="https://images.unsplash.com/photo-1454165833767-027ffae70267?auto=format&fit=crop&q=80&w=2000"
+                class="w-full h-full object-cover">
+        </div>
+        <div class="container mx-auto px-4 relative z-10 text-center text-white">
+            <h1 class="text-5xl md:text-7xl font-bold mb-6">More Than Distributors—<br><span
+                    class="text-pjOrange text-4xl md:text-6xl">We Are Partners.</span></h1>
+            <p class="text-xl text-gray-300 max-w-2xl mx-auto leading-relaxed">Dedicated to optimizing industrial
+                performance through technical excellence and value-selling since 2007.</p>
+        </div>
+    </section>
+
+    <!-- History Timeline -->
+    <section class="py-24">
+        <div class="container mx-auto px-4">
+            <h2 class="text-4xl font-bold text-pjBlue text-center mb-20 text-balance">The PJ Journey</h2>
+            <div class="relative wrap overflow-hidden p-10 h-full">
+                <div class="border-2-2 absolute border-opacity-20 border-pjBlue h-full border" style="left: 50%"></div>
+
+                <!-- 2007 -->
+                <div class="mb-8 flex justify-between items-center w-full right-timeline">
+                    <div class="order-1 w-5/12"></div>
+                    <div class="z-20 flex items-center order-1 bg-pjBlue shadow-xl w-12 h-12 rounded-full">
+                        <h1 class="mx-auto font-semibold text-lg text-white">2007</h1>
+                    </div>
+                    <div class="order-1 bg-pjNeutral rounded-lg shadow-xl w-5/12 px-6 py-4 border-l-4 border-pjOrange">
+                        <h3 class="font-bold text-pjBlue text-xl mb-1">Establishment</h3>
+                        <p class="text-sm leading-snug tracking-wide text-gray-500 text-opacity-100">PJ Enterprise was
+                            founded by Mr. Jigish Shah with a vision to revolutionize industrial distribution in
+                            Vadodara.</p>
+                    </div>
+                </div>
+
+                <!-- 2012 -->
+                <div class="mb-8 flex justify-between flex-row-reverse items-center w-full left-timeline">
+                    <div class="order-1 w-5/12"></div>
+                    <div class="z-20 flex items-center order-1 bg-pjOrange shadow-xl w-12 h-12 rounded-full">
+                        <h1 class="mx-auto text-white font-semibold text-lg">2012</h1>
+                    </div>
+                    <div class="order-1 bg-pjNeutral rounded-lg shadow-xl w-5/12 px-6 py-4 border-r-4 border-pjBlue">
+                        <h3 class="font-bold text-pjBlue text-xl mb-1">Shell Partnership</h3>
+                        <p class="text-sm leading-snug tracking-wide text-gray-500 text-opacity-100">Became an
+                            Authorized Distributor for Shell Lubricants, bringing world-class technology to Gujarat’s
+                            industries.</p>
+                    </div>
+                </div>
+
+                <!-- 2018 -->
+                <div class="mb-8 flex justify-between items-center w-full right-timeline">
+                    <div class="order-1 w-5/12"></div>
+                    <div class="z-20 flex items-center order-1 bg-pjBlue shadow-xl w-12 h-12 rounded-full">
+                        <h1 class="mx-auto font-semibold text-lg text-white">2018</h1>
+                    </div>
+                    <div class="order-1 bg-pjNeutral rounded-lg shadow-xl w-5/12 px-6 py-4 border-l-4 border-pjOrange">
+                        <h3 class="font-bold text-pjBlue text-xl mb-1">Tyrolit & Groz Expansion</h3>
+                        <p class="text-sm leading-snug tracking-wide text-gray-500 text-opacity-100">Expanded portfolio
+                            to include Abrasives and Tools, becoming a comprehensive shop for industrial maintenance.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Present -->
+                <div class="mb-8 flex justify-between flex-row-reverse items-center w-full left-timeline">
+                    <div class="order-1 w-5/12"></div>
+                    <div class="z-20 flex items-center order-1 bg-pjOrange shadow-xl w-12 h-12 rounded-full">
+                        <h1 class="mx-auto text-white font-semibold text-lg">Present</h1>
+                    </div>
+                    <div class="order-1 bg-pjBlue text-white rounded-lg shadow-xl w-5/12 px-6 py-4">
+                        <h3 class="font-bold text-xl mb-1">17+ Years of Trust</h3>
+                        <p class="text-sm leading-snug tracking-wide text-gray-100">Continuing to lead with technical
+                            consultation and a customer-first value-selling approach.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Founder Section -->
+    <section class="py-24 bg-pjNeutral">
+        <div class="container mx-auto px-4">
+            <div class="grid lg:grid-cols-2 gap-16 items-center">
+                <div class="relative">
+                    <div class="aspect-[4/5] rounded-2xl overflow-hidden shadow-2xl">
+                        <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&q=80&w=800"
+                            alt="Mr. Jigish Shah" class="w-full h-full object-cover">
+                    </div>
+                    <div class="absolute -bottom-6 -right-6 bg-pjOrange text-white p-8 rounded-xl hidden md:block">
+                        <p class="text-2xl font-black">"Value is what <br>we deliver."</p>
+                    </div>
+                </div>
+                <div>
+                    <h2 class="text-pjOrange font-bold uppercase tracking-widest mb-4">The Leadership</h2>
+                    <h3 class="text-4xl md:text-5xl font-bold text-pjBlue mb-8">Mr. Jigish Shah</h3>
+                    <div class="space-y-6 text-gray-600 text-lg leading-relaxed">
+                        <p>With over two decades of experience in the industrial sector, Mr. Shah founded PJ Enterprise
+                            on a simple yet radical principle: **Technical Consultation must precede Sales.**</p>
+                        <p>Under his leadership, the company has moved away from traditional price-driven selling to a
+                            **Value-Selling** model, where we analyze the customer's total cost of ownership and
+                            engineering constraints.</p>
+                        <blockquote class="italic border-l-4 border-pjBlue pl-6 text-pjBlue font-medium py-2">
+                            "Our goal isn't just to sell a drum of oil; it's to ensure that the machine it goes into
+                            runs more efficiently, lasts longer, and costs less to maintain."
+                        </blockquote>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Infrastructure -->
+    <section class="py-24">
+        <div class="container mx-auto px-4 text-center mb-16">
+            <h2 class="text-4xl font-bold text-pjBlue mb-4">Our Infrastructure</h2>
+            <p class="text-gray-500 max-w-2xl mx-auto">Strategically located in GIDC Makarpura, our facilities ensure
+                that the right product reaches you at the right time.</p>
+        </div>
+        <div class="container mx-auto px-4 grid md:grid-cols-3 gap-8">
+            <div class="group">
+                <div class="aspect-video rounded-xl overflow-hidden mb-4 shadow-sm group-hover:shadow-lg transition">
+                    <img src="https://images.unsplash.com/photo-1586528116311-ad86d6f54dfb?auto=format&fit=crop&q=80&w=800"
+                        class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                </div>
+                <h4 class="font-bold text-pjBlue">Modern Warehouse</h4>
+                <p class="text-sm text-gray-500">5000+ sq. ft. moisture-controlled storage.</p>
+            </div>
+            <div class="group">
+                <div class="aspect-video rounded-xl overflow-hidden mb-4 shadow-sm group-hover:shadow-lg transition">
+                    <img src="https://images.unsplash.com/photo-1519003722824-192d99217359?auto=format&fit=crop&q=80&w=800"
+                        class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                </div>
+                <h4 class="font-bold text-pjBlue">Dedicated Delivery Fleet</h4>
+                <p class="text-sm text-gray-500">Ensuring 24-hour delivery across Vadodara.</p>
+            </div>
+            <div class="group">
+                <div class="aspect-video rounded-xl overflow-hidden mb-4 shadow-sm group-hover:shadow-lg transition">
+                    <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&q=80&w=800"
+                        class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                </div>
+                <h4 class="font-bold text-pjBlue">Technical Lab</h4>
+                <p class="text-sm text-gray-500">On-site analysis for fluid health monitoring.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-pjBlue text-white pt-16 pb-8">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
+                <div>
+                    <h5 class="text-xl font-bold mb-6">PJ <span class="text-pjOrange">ENTERPRISE</span></h5>
+                    <p class="text-gray-400 mb-6 leading-relaxed">
+                        Authorized Industrial Distributor providing value-driven technical solutions to industries
+                        across India since 2007.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="#"
+                            class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-pjOrange transition"><i
+                                class="fab fa-linkedin-in"></i></a>
+                        <a href="#"
+                            class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-pjOrange transition"><i
+                                class="fab fa-facebook-f"></i></a>
+                    </div>
+                </div>
+                <div>
+                    <h5 class="text-lg font-bold mb-6">Quick Links</h5>
+                    <ul class="space-y-4 text-gray-400">
+                        <li><a href="index.html" class="hover:text-pjOrange transition">Home</a></li>
+                        <li><a href="about.html" class="hover:text-pjOrange transition">About Us</a></li>
+                        <li><a href="category.html" class="hover:text-pjOrange transition">Product Catalog</a></li>
+                        <li><a href="industry-solution.html" class="hover:text-pjOrange transition">Industries</a></li>
+                        <li><a href="contact.html" class="hover:text-pjOrange transition">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h5 class="text-lg font-bold mb-6">Our Principal Partners</h5>
+                    <ul class="space-y-4 text-gray-400 text-sm">
+                        <li>Shell Lubricants</li>
+                        <li>Tyrolit Abrasives</li>
+                        <li>Quaker Houghton</li>
+                        <li>EWAC Alloys</li>
+                        <li>GROZ Tools</li>
+                    </ul>
+                </div>
+                <div>
+                    <h5 class="text-lg font-bold mb-6">Contact Us</h5>
+                    <ul class="space-y-4 text-gray-400">
+                        <li class="flex items-start">
+                            <i class="fas fa-map-marker-alt text-pjOrange mt-1 mr-3"></i>
+                            <span>GIDC Makarpura, Vadodara, Gujarat, India</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-phone-alt text-pjOrange mr-3"></i>
+                            <span>+91 99798 56997</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-envelope text-pjOrange mr-3"></i>
+                            <span>info@pjenterprise.in</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="pt-8 border-t border-white/10 text-center text-gray-500 text-sm">
+                <p>&copy; 2026 PJ Enterprise. All Rights Reserved. | Designed with Industrial Precision.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+
+</html>

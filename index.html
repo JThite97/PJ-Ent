@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PJ Enterprise | Industrial Distribution & Technical Consultation</title>
+    <meta name="description"
+        content="Authorized Distributor for Shell, Tyrolit & Quaker Houghton in Vadodara. Value-selling technical solutions for industrial lubricants & abrasives since 2007.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Structured Data (JSON-LD) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "LocalBusiness",
+      "name": "PJ Enterprise",
+      "founder": "Jigish Shah",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "113/7 GIDC Makarpura",
+        "addressLocality": "Vadodara",
+        "addressRegion": "Gujarat",
+        "postalCode": "390010",
+        "addressCountry": "IN"
+      },
+      "telephone": "+91 99798 56997",
+      "url": "https://www.pjenterprise.in",
+      "foundingDate": "2007",
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 22.2536,
+        "longitude": 73.1947
+      }
+    }
+    </script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        pjBlue: '#1B365D',
+                        pjOrange: '#F97316',
+                    },
+                }
+            }
+        }
+    </script>
+</head>
+
+<body class="bg-white">
+
+    <!-- Top Info Bar -->
+    <div class="bg-pjBlue text-white py-2 px-4 text-sm hidden md:block">
+        <div class="container mx-auto flex justify-between items-center">
+            <div class="flex items-center space-x-6">
+                <span><i class="fas fa-phone-alt text-pjOrange mr-2"></i>+91 99798 56997</span>
+                <span><i class="fas fa-map-marker-alt text-pjOrange mr-2"></i>GIDC Makarpura, Vadodara</span>
+            </div>
+            <div class="flex items-center space-x-4">
+                <a href="contact.html" class="hover:text-pjOrange transition">Technical Consultation</a>
+                <span class="text-gray-400">|</span>
+                <a href="resources.html" class="hover:text-pjOrange transition">Downloads</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Navigation -->
+    <header class="sticky top-0 z-50 glass-nav">
+        <nav class="container mx-auto px-4 py-4 flex justify-between items-center">
+            <div class="flex items-center">
+                <!-- Placeholder for Logo -->
+                <div class="text-2xl font-bold text-pjBlue">
+                    PJ<span class="text-pjOrange">ENTERPRISE</span>
+                </div>
+            </div>
+
+            <!-- Desktop Menu -->
+            <div class="hidden lg:flex items-center space-x-8 font-medium">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="about.html" class="nav-link text-gray-600 hover:text-pjBlue">About Us</a>
+                <a href="category.html" class="nav-link text-gray-600 hover:text-pjBlue">Products</a>
+                <a href="industry-solution.html" class="nav-link text-gray-600 hover:text-pjBlue">Industries</a>
+                <a href="resources.html" class="nav-link text-gray-600 hover:text-pjBlue">Resources</a>
+                <a href="contact.html" class="nav-link text-gray-600 hover:text-pjBlue">Contact</a>
+            </div>
+
+            <div class="flex items-center space-x-4">
+                <a href="tel:+919979856997" class="md:hidden text-pjBlue text-xl">
+                    <i class="fas fa-phone-alt"></i>
+                </a>
+                <button
+                    class="bg-pjOrange text-white px-6 py-2.5 rounded-md font-semibold hover:bg-orange-600 transition shadow-md whitespace-nowrap">
+                    Request a Quote
+                </button>
+                <!-- Mobile Menu Trigger -->
+                <button class="lg:hidden text-pjBlue text-2xl focus:outline-none">
+                    <i class="fas fa-bars"></i>
+                </button>
+        </nav>
+    </header>
+
+    <!-- Mobile Navigation Menu Overlay -->
+    <div id="mobile-menu"
+        class="fixed inset-0 z-[60] bg-pjBlue translate-x-full transition-transform duration-300 lg:hidden">
+        <div class="flex flex-col h-full p-8">
+            <div class="flex justify-between items-center mb-16">
+                <div class="text-2xl font-bold text-white">PJ<span class="text-pjOrange">ENTERPRISE</span></div>
+                <button id="close-mobile-menu" class="text-white text-3xl">&times;</button>
+            </div>
+            <nav class="flex flex-col space-y-8 text-2xl font-bold text-white">
+                <a href="index.html" class="hover:text-pjOrange transition">Home</a>
+                <a href="about.html" class="hover:text-pjOrange transition">About Us</a>
+                <a href="category.html" class="hover:text-pjOrange transition">Products</a>
+                <a href="industry-solution.html" class="hover:text-pjOrange transition">Industries</a>
+                <a href="resources.html" class="hover:text-pjOrange transition">Resources</a>
+                <a href="contact.html" class="hover:text-pjOrange transition">Contact</a>
+            </nav>
+            <div class="mt-auto pb-10">
+                <p class="text-gray-400 text-sm mb-4">Urgent Inquiries:</p>
+                <a href="tel:+919979856997" class="text-pjOrange text-2xl font-bold">+91 99798 56997</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero-gradient min-h-[85vh] flex items-center text-white relative overflow-hidden">
+        <div class="container mx-auto px-4 py-20 relative z-10">
+            <div class="max-w-3xl">
+                <span class="text-pjOrange font-bold tracking-widest uppercase mb-4 block">Authorized Industrial
+                    Distributor</span>
+                <h1 class="text-5xl md:text-7xl font-bold leading-tight mb-6">
+                    Optimizing Industrial <br>Performance Since 2007
+                </h1>
+                <p class="text-xl text-gray-200 mb-10 leading-relaxed max-w-2xl">
+                    We don't just sell products; we provide technical consultation to optimize your machinery's cost and
+                    performance with world-class lubricants, abrasives, and welding solutions.
+                </p>
+                <div class="flex flex-col sm:flex-row space-y-4 sm:space-y-0 sm:space-x-4">
+                    <a href="#products"
+                        class="bg-pjOrange text-white px-8 py-4 rounded-md font-bold text-center hover:bg-orange-600 transition shadow-lg inline-block">
+                        View Product Range
+                    </a>
+                    <a href="#"
+                        class="bg-white/10 backdrop-blur-md border border-white/20 text-white px-8 py-4 rounded-md font-bold text-center hover:bg-white/20 transition inline-block">
+                        Our Partners
+                    </a>
+                </div>
+            </div>
+        </div>
+        <!-- Decorative element -->
+        <div
+            class="absolute bottom-0 right-0 w-1/3 h-full bg-gradient-to-l from-pjBlue/20 to-transparent hidden lg:block">
+        </div>
+    </section>
+
+    <!-- Trust Strip (Partner Logos) -->
+    <section class="bg-pj-gray-light py-10 border-b">
+        <div class="container mx-auto px-4">
+            <p class="text-center text-gray-500 font-medium uppercase tracking-widest text-xs mb-8">Authorized
+                Distributor For</p>
+            <div
+                class="flex flex-wrap justify-center items-center gap-8 md:gap-16 opacity-70 grayscale hover:grayscale-0 transition-all duration-500">
+                <!-- 
+                    Shell: https://upload.wikimedia.org/wikipedia/en/thumb/e/e8/Shell_logo.svg/1200px-Shell_logo.svg.png
+                    Tyrolit: https://www.tyrolit.com/fileadmin/templates/images/tyrolit_logo_blue.png
+                    Quaker Houghton: https://www.quakerhoughton.com/wp-content/themes/quakerhoughton/assets/images/logo.svg
+                -->
+                <img src="https://upload.wikimedia.org/wikipedia/en/thumb/e/e8/Shell_logo.svg/1200px-Shell_logo.svg.png"
+                    alt="Shell Logo" class="h-12 md:h-16 object-contain">
+                <div class="text-2xl font-black text-gray-400">TYROLIT</div>
+                <div class="text-lg font-bold text-gray-400 italic">Quaker Houghton</div>
+                <div class="text-2xl font-bold text-gray-400">EWAC</div>
+                <div class="text-2xl font-bold text-gray-400 tracking-tighter">GROZ</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section (Value Proposition) -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-4 gap-10 text-center">
+                <div>
+                    <div class="text-4xl font-bold text-pjBlue mb-2">17+</div>
+                    <div class="text-gray-600 font-medium">Years of Excellence</div>
+                </div>
+                <div>
+                    <div class="text-4xl font-bold text-pjBlue mb-2">5+</div>
+                    <div class="text-gray-600 font-medium">Global Partners</div>
+                </div>
+                <div>
+                    <div class="text-4xl font-bold text-pjBlue mb-2">500+</div>
+                    <div class="text-gray-600 font-medium">Technical Solutions</div>
+                </div>
+                <div>
+                    <div class="text-4xl font-bold text-pjBlue mb-2">24/7</div>
+                    <div class="text-gray-600 font-medium">Consultation Support</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Product Categories Grid -->
+    <section id="products" class="py-24 bg-pj-gray-light">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row justify-between items-end mb-16">
+                <div class="max-w-2xl">
+                    <h2 class="text-pjOrange font-bold uppercase tracking-wider mb-3">Our Core Expertise</h2>
+                    <h3 class="text-4xl md:text-5xl font-bold text-pjBlue">Precision Engineered <br>Industrial Solutions
+                    </h3>
+                </div>
+                <a href="category.html"
+                    class="text-pjBlue font-bold border-b-2 border-pjOrange pb-1 hover:text-pjOrange transition-colors mt-6 md:mt-0">
+                    Explore Full Catalog <i class="fas fa-arrow-right ml-2"></i>
+                </a>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Lubricants -->
+                <div class="category-card bg-white rounded-xl overflow-hidden shadow-sm group">
+                    <div class="h-64 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1610492421972-1900404d33f7?auto=format&fit=crop&q=80&w=800"
+                            alt="Industrial Lubricants"
+                            class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                    </div>
+                    <div class="p-8">
+                        <div class="text-xs font-bold text-pjOrange uppercase mb-2">Shell Authorized</div>
+                        <h4 class="text-2xl font-bold text-pjBlue mb-4">Lubricants</h4>
+                        <p class="text-gray-600 mb-6">High-performance oils and greases designed to extend equipment
+                            life and reduce downtime.</p>
+                        <ul class="space-y-2 mb-8 text-sm text-gray-500">
+                            <li><i class="fas fa-check text-pjOrange mr-2"></i> Engine & Hydraulic Oils</li>
+                            <li><i class="fas fa-check text-pjOrange mr-2"></i> Industrial Greases</li>
+                            <li><i class="fas fa-check text-pjOrange mr-2"></i> Specialty Fluids</li>
+                        </ul>
+                        <button
+                            class="w-full py-3 border border-pjBlue text-pjBlue font-bold rounded hover:bg-pjBlue hover:text-white transition group-hover:bg-pjBlue group-hover:text-white">
+                            View Range
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Metal Working Fluids -->
+                <div class="category-card bg-white rounded-xl overflow-hidden shadow-sm group">
+                    <div class="h-64 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1504917595217-d4dc5f9c4739?auto=format&fit=crop&q=80&w=800"
+                            alt="Metal Working Fluids"
+                            class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                    </div>
+                    <div class="p-8">
+                        <div class="text-xs font-bold text-pjOrange uppercase mb-2">Quaker Houghton</div>
+                        <h4 class="text-2xl font-bold text-pjBlue mb-4">Metal Working Fluids</h4>
+                        <p class="text-gray-600 mb-6">Advanced cooling and lubrication solutions for machining, rolling,
+                            and forming processes.</p>
+                        <ul class="space-y-2 mb-8 text-sm text-gray-500">
+                            <li><i class="fas fa-check text-pjOrange mr-2"></i> Coolants & Cleaners</li>
+                            <li><i class="fas fa-check text-pjOrange mr-2"></i> Corrosion Preventives</li>
+                            <li><i class="fas fa-check text-pjOrange mr-2"></i> Forging Lubricants</li>
+                        </ul>
+                        <button
+                            class="w-full py-3 border border-pjBlue text-pjBlue font-bold rounded hover:bg-pjBlue hover:text-white transition group-hover:bg-pjBlue group-hover:text-white">
+                            View Range
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Abrasives -->
+                <div class="category-card bg-white rounded-xl overflow-hidden shadow-sm group">
+                    <div class="h-64 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1530124560677-bdaea024f0e1?auto=format&fit=crop&q=80&w=800"
+                            alt="Abrasives"
+                            class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                    </div>
+                    <div class="p-8">
+                        <div class="text-xs font-bold text-pjOrange uppercase mb-2">Tyrolit Partner</div>
+                        <h4 class="text-2xl font-bold text-pjBlue mb-4">Abrasives</h4>
+                        <p class="text-gray-600 mb-6">Premium grinding, cutting, and surface finishing tools for
+                            industrial precision.</p>
+                        <ul class="space-y-2 mb-8 text-sm text-gray-500">
+                            <li><i class="fas fa-check text-pjOrange mr-2"></i> Grinding Wheels</li>
+                            <li><i class="fas fa-check text-pjOrange mr-2"></i> Cutting Discs</li>
+                            <li><i class="fas fa-check text-pjOrange mr-2"></i> Flap Discs</li>
+                        </ul>
+                        <button
+                            class="w-full py-3 border border-pjBlue text-pjBlue font-bold rounded hover:bg-pjBlue hover:text-white transition group-hover:bg-pjBlue group-hover:text-white">
+                            View Range
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Welding -->
+                <div class="category-card bg-white rounded-xl overflow-hidden shadow-sm group">
+                    <div class="h-64 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?auto=format&fit=crop&q=80&w=800"
+                            alt="Welding Solutions"
+                            class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                    </div>
+                    <div class="p-8">
+                        <div class="text-xs font-bold text-pjOrange uppercase mb-2">EWAC Alloys</div>
+                        <h4 class="text-2xl font-bold text-pjBlue mb-4">Welding</h4>
+                        <p class="text-gray-600 mb-6">Specialized welding electrodes and equipment for wear protection
+                            and reclamation.</p>
+                        <ul class="space-y-2 mb-8 text-sm text-gray-500">
+                            <li><i class="fas fa-check text-pjOrange mr-2"></i> Reclamation Alloys</li>
+                            <li><i class="fas fa-check text-pjOrange mr-2"></i> Welding Machines</li>
+                            <li><i class="fas fa-check text-pjOrange mr-2"></i> Hardfacing Solutions</li>
+                        </ul>
+                        <button
+                            class="w-full py-3 border border-pjBlue text-pjBlue font-bold rounded hover:bg-pjBlue hover:text-white transition group-hover:bg-pjBlue group-hover:text-white">
+                            View Range
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Tools -->
+                <div class="category-card bg-white rounded-xl overflow-hidden shadow-sm group">
+                    <div class="h-64 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1572981779307-38b8cabb2407?auto=format&fit=crop&q=80&w=800"
+                            alt="Tools"
+                            class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                    </div>
+                    <div class="p-8">
+                        <div class="text-xs font-bold text-pjOrange uppercase mb-2">GROZ Tools</div>
+                        <h4 class="text-2xl font-bold text-pjBlue mb-4">Tools & Equipment</h4>
+                        <p class="text-gray-600 mb-6">Precision engineering tools, lubrication equipment, and hardware
+                            for workshops.</p>
+                        <ul class="space-y-2 mb-8 text-sm text-gray-500">
+                            <li><i class="fas fa-check text-pjOrange mr-2"></i> Lubrication Tools</li>
+                            <li><i class="fas fa-check text-pjOrange mr-2"></i> Hand Tools</li>
+                            <li><i class="fas fa-check text-pjOrange mr-2"></i> Workshop Equipment</li>
+                        </ul>
+                        <button
+                            class="w-full py-3 border border-pjBlue text-pjBlue font-bold rounded hover:bg-pjBlue hover:text-white transition group-hover:bg-pjBlue group-hover:text-white">
+                            View Range
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Consultation CTA Card -->
+                <div
+                    class="bg-pj-blue rounded-xl overflow-hidden shadow-lg p-10 flex flex-col justify-center items-center text-center text-white border-2 border-pjOrange">
+                    <h4 class="text-3xl font-bold mb-6">Not sure what you need?</h4>
+                    <p class="text-gray-300 mb-10">Our technical experts provide on-site consultation to find the
+                        perfect solution for your specific application.</p>
+                    <button
+                        class="bg-pjOrange text-white px-10 py-4 rounded font-bold hover:bg-orange-600 transition shadow-lg">
+                        Book Free Consultation
+                    </button>
+                    <p class="mt-4 text-sm text-gray-400">Response within 24 hours</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-pjBlue text-white pt-16 pb-8">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
+                <div>
+                    <h5 class="text-xl font-bold mb-6">PJ <span class="text-pjOrange">ENTERPRISE</span></h5>
+                    <p class="text-gray-400 mb-6 leading-relaxed">
+                        Authorized Industrial Distributor providing value-driven technical solutions to industries
+                        across India since 2007.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="#"
+                            class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-pjOrange transition"><i
+                                class="fab fa-linkedin-in"></i></a>
+                        <a href="#"
+                            class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-pjOrange transition"><i
+                                class="fab fa-facebook-f"></i></a>
+                    </div>
+                </div>
+                <div>
+                    <h5 class="text-lg font-bold mb-6">Quick Links</h5>
+                    <ul class="space-y-4 text-gray-400">
+                        <li><a href="index.html" class="hover:text-pjOrange transition">Home</a></li>
+                        <li><a href="about.html" class="hover:text-pjOrange transition">About Us</a></li>
+                        <li><a href="category.html" class="hover:text-pjOrange transition">Product Catalog</a></li>
+                        <li><a href="industry-solution.html" class="hover:text-pjOrange transition">Industries</a></li>
+                        <li><a href="contact.html" class="hover:text-pjOrange transition">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h5 class="text-lg font-bold mb-6">Our Principal Partners</h5>
+                    <ul class="space-y-4 text-gray-400 text-sm">
+                        <li>Shell Lubricants</li>
+                        <li>Tyrolit Abrasives</li>
+                        <li>Quaker Houghton</li>
+                        <li>EWAC Alloys</li>
+                        <li>GROZ Tools</li>
+                    </ul>
+                </div>
+                <div>
+                    <h5 class="text-lg font-bold mb-6">Contact Us</h5>
+                    <ul class="space-y-4 text-gray-400">
+                        <li class="flex items-start">
+                            <i class="fas fa-map-marker-alt text-pjOrange mt-1 mr-3"></i>
+                            <span>GIDC Makarpura, Vadodara, Gujarat, India</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-phone-alt text-pjOrange mr-3"></i>
+                            <span>+91 99798 56997</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-envelope text-pjOrange mr-3"></i>
+                            <span>info@pjenterprise.in</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="pt-8 border-t border-white/10 text-center text-gray-500 text-sm">
+                <p>&copy; 2026 PJ Enterprise. All Rights Reserved. | Designed with Industrial Precision.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+
+</body>
+
+</html>

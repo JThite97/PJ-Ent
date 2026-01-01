@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resources & Downloads | PJ Enterprise - TDS/MSDS Center</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        pjBlue: '#1B365D',
+                        pjOrange: '#F97316',
+                        pjNeutral: '#F3F4F6'
+                    },
+                }
+            }
+        }
+    </script>
+</head>
+
+<body class="bg-gray-50">
+
+    <!-- Top Info Bar -->
+    <div class="bg-pjBlue text-white py-2 px-4 text-sm hidden md:block">
+        <div class="container mx-auto flex justify-between items-center">
+            <div class="flex items-center space-x-6">
+                <span><i class="fas fa-phone-alt text-pjOrange mr-2"></i>+91 99798 56997</span>
+                <span><i class="fas fa-map-marker-alt text-pjOrange mr-2"></i>GIDC Makarpura, Vadodara</span>
+            </div>
+            <div class="flex items-center space-x-4">
+                <a href="contact.html" class="hover:text-pjOrange transition">Technical Consultation</a>
+                <span class="text-gray-400">|</span>
+                <a href="resources.html" class="hover:text-pjOrange transition">Downloads</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Navigation -->
+    <header class="sticky top-0 z-50 glass-nav transition-all duration-300 py-4">
+        <nav class="container mx-auto px-4 flex justify-between items-center">
+            <div class="flex items-center">
+                <a href="index.html" class="text-2xl font-bold text-pjBlue">
+                    PJ<span class="text-pjOrange">ENTERPRISE</span>
+                </a>
+            </div>
+
+            <!-- Desktop Menu -->
+            <div class="hidden lg:flex items-center space-x-8 font-medium">
+                <a href="index.html" class="nav-link text-gray-600 hover:text-pjBlue">Home</a>
+                <a href="about.html" class="nav-link text-gray-600 hover:text-pjBlue">About Us</a>
+                <a href="category.html" class="nav-link text-gray-600 hover:text-pjBlue">Products</a>
+                <a href="industry-solution.html" class="nav-link text-gray-600 hover:text-pjBlue">Industries</a>
+                <a href="resources.html" class="nav-link text-gray-600 hover:text-pjBlue">Resources</a>
+                <a href="contact.html" class="nav-link text-gray-600 hover:text-pjBlue">Contact</a>
+            </div>
+
+            <div class="flex items-center space-x-4">
+                <a href="tel:+919979856997" class="md:hidden text-pjBlue text-xl">
+                    <i class="fas fa-phone-alt"></i>
+                </a>
+                <a href="contact.html"
+                    class="bg-pjOrange text-white px-6 py-2.5 rounded-md font-semibold hover:bg-orange-600 transition shadow-md whitespace-nowrap">
+                    Request a Quote
+                </a>
+                <button class="lg:hidden text-pjBlue text-2xl focus:outline-none">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Mobile Navigation Menu Overlay -->
+    <div id="mobile-menu"
+        class="fixed inset-0 z-[60] bg-pjBlue translate-x-full transition-transform duration-300 lg:hidden">
+        <div class="flex flex-col h-full p-8">
+            <div class="flex justify-between items-center mb-16">
+                <div class="text-2xl font-bold text-white">PJ<span class="text-pjOrange">ENTERPRISE</span></div>
+                <button id="close-mobile-menu" class="text-white text-3xl focus:outline-none">&times;</button>
+            </div>
+            <nav class="flex flex-col space-y-8 text-2xl font-bold text-white">
+                <a href="index.html" class="hover:text-pjOrange transition">Home</a>
+                <a href="about.html" class="hover:text-pjOrange transition">About Us</a>
+                <a href="category.html" class="hover:text-pjOrange transition">Products</a>
+                <a href="industry-solution.html" class="hover:text-pjOrange transition">Industries</a>
+                <a href="resources.html" class="hover:text-pjOrange transition">Resources</a>
+                <a href="contact.html" class="hover:text-pjOrange transition">Contact</a>
+            </nav>
+            <div class="mt-auto pb-10">
+                <p class="text-gray-400 text-sm mb-4">Urgent Inquiries:</p>
+                <a href="tel:+919979856997" class="text-pjOrange text-2xl font-bold">+91 99798 56997</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Sticky Sub Header for Search -->
+    <div class="bg-white border-b border-gray-100 py-10">
+        <div class="container mx-auto px-4">
+            <div class="max-w-4xl mx-auto">
+                <h1 class="text-3xl font-bold text-pjBlue mb-8 text-center">Technical Resource Center</h1>
+                <div class="relative group">
+                    <input type="text" placeholder="Search by Product Name or CAS Number (e.g. Tellus S2, 64742-54-7)"
+                        class="w-full pl-14 pr-6 py-6 rounded-2xl border-2 border-gray-100 focus:border-pjOrange focus:ring-4 focus:ring-pjOrange/5 outline-none text-lg transition shadow-sm group-hover:shadow-md">
+                    <i
+                        class="fas fa-search absolute left-6 top-1/2 -translate-y-1/2 text-gray-300 text-xl group-focus-within:text-pjOrange transition"></i>
+                </div>
+                <div class="mt-4 flex flex-wrap gap-4 text-xs text-gray-400 justify-center">
+                    <span>Popular: Shell Tellus MSDS, Omala TDS, Quaker Coolants</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <main class="container mx-auto px-4 py-16">
+        <div class="flex flex-col lg:flex-row gap-12">
+
+            <!-- Filters Sidebar -->
+            <aside class="w-full lg:w-1/4">
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-gray-100 sticky top-24">
+                    <h3
+                        class="font-bold text-pjBlue mb-8 uppercase tracking-widest text-xs border-b border-gray-50 pb-4">
+                        Filter Documents</h3>
+
+                    <div class="mb-10">
+                        <p class="font-bold text-gray-900 mb-4 text-sm">Principals</p>
+                        <div class="space-y-4">
+                            <label class="flex items-center cursor-pointer group">
+                                <input type="checkbox"
+                                    class="w-5 h-5 rounded border-gray-200 text-pjOrange focus:ring-pjOrange transition">
+                                <span class="ml-3 text-gray-600 group-hover:text-pjBlue">Shell</span>
+                            </label>
+                            <label class="flex items-center cursor-pointer group">
+                                <input type="checkbox"
+                                    class="w-5 h-5 rounded border-gray-200 text-pjOrange focus:ring-pjOrange transition">
+                                <span class="ml-3 text-gray-600 group-hover:text-pjBlue">Tyrolit</span>
+                            </label>
+                            <label class="flex items-center cursor-pointer group">
+                                <input type="checkbox"
+                                    class="w-5 h-5 rounded border-gray-200 text-pjOrange focus:ring-pjOrange transition">
+                                <span class="ml-3 text-gray-600 group-hover:text-pjBlue">Quaker Houghton</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="mb-10">
+                        <p class="font-bold text-gray-900 mb-4 text-sm">Document Type</p>
+                        <div class="space-y-4">
+                            <label class="flex items-center cursor-pointer group">
+                                <input type="checkbox"
+                                    class="w-5 h-5 rounded border-gray-200 text-pjOrange focus:ring-pjOrange transition">
+                                <span class="ml-3 text-gray-600 group-hover:text-pjBlue">TDS (Technical)</span>
+                            </label>
+                            <label class="flex items-center cursor-pointer group">
+                                <input type="checkbox"
+                                    class="w-5 h-5 rounded border-gray-200 text-pjOrange focus:ring-pjOrange transition">
+                                <span class="ml-3 text-gray-600 group-hover:text-pjBlue">MSDS (Safety)</span>
+                            </label>
+                            <label class="flex items-center cursor-pointer group">
+                                <input type="checkbox"
+                                    class="w-5 h-5 rounded border-gray-200 text-pjOrange focus:ring-pjOrange transition">
+                                <span class="ml-3 text-gray-600 group-hover:text-pjBlue">Product Brochure</span>
+                            </label>
+                        </div>
+                    </div>
+                </div>
+            </aside>
+
+            <!-- Table Section -->
+            <div class="w-full lg:w-3/4">
+                <div class="bg-white rounded-2xl shadow-sm border border-gray-100 overflow-hidden">
+                    <div class="overflow-x-auto">
+                        <table class="w-full text-left">
+                            <thead class="bg-pjBlue text-white">
+                                <tr>
+                                    <th class="px-8 py-5 font-bold whitespace-nowrap">Document Name</th>
+                                    <th class="px-8 py-5 font-bold whitespace-nowrap">Brand</th>
+                                    <th class="px-8 py-5 font-bold whitespace-nowrap">Category</th>
+                                    <th class="px-8 py-5 font-bold text-right">Action</th>
+                                </tr>
+                            </thead>
+                            <tbody class="divide-y divide-gray-50">
+                                <tr class="hover:bg-gray-50 transition">
+                                    <td class="px-8 py-6">
+                                        <div class="flex items-center">
+                                            <i class="far fa-file-pdf text-red-600 mr-3 text-xl"></i>
+                                            <span class="font-bold text-pjBlue">Shell Tellus S2 MX 68 - TDS</span>
+                                        </div>
+                                    </td>
+                                    <td class="px-8 py-6 text-gray-600">Shell</td>
+                                    <td class="px-8 py-6"><span
+                                            class="bg-gray-100 text-[10px] font-bold px-2 py-1 rounded text-gray-500 uppercase">Industrial
+                                            Lubricants</span></td>
+                                    <td class="px-8 py-6 text-right">
+                                        <button
+                                            class="bg-red-50 text-red-600 px-4 py-2 rounded-lg font-bold text-xs hover:bg-red-600 hover:text-white transition">
+                                            <i class="fas fa-download mr-2"></i> PDF
+                                        </button>
+                                    </td>
+                                </tr>
+                                <tr class="hover:bg-gray-50 transition">
+                                    <td class="px-8 py-6">
+                                        <div class="flex items-center">
+                                            <i class="far fa-file-pdf text-red-600 mr-3 text-xl"></i>
+                                            <span class="font-bold text-pjBlue">Shell Omala S2 G 220 - MSDS</span>
+                                        </div>
+                                    </td>
+                                    <td class="px-8 py-6 text-gray-600">Shell</td>
+                                    <td class="px-8 py-6"><span
+                                            class="bg-gray-100 text-[10px] font-bold px-2 py-1 rounded text-gray-500 uppercase">Gear
+                                            Oils</span></td>
+                                    <td class="px-8 py-6 text-right">
+                                        <button
+                                            class="bg-red-50 text-red-600 px-4 py-2 rounded-lg font-bold text-xs hover:bg-red-600 hover:text-white transition">
+                                            <i class="fas fa-download mr-2"></i> PDF
+                                        </button>
+                                    </td>
+                                </tr>
+                                <tr class="hover:bg-gray-50 transition">
+                                    <td class="px-8 py-6">
+                                        <div class="flex items-center">
+                                            <i class="far fa-file-pdf text-red-600 mr-3 text-xl"></i>
+                                            <span class="font-bold text-pjBlue">Tyrolit Premium Abrasives -
+                                                Catalog</span>
+                                        </div>
+                                    </td>
+                                    <td class="px-8 py-6 text-gray-600">Tyrolit</td>
+                                    <td class="px-8 py-6"><span
+                                            class="bg-gray-100 text-[10px] font-bold px-2 py-1 rounded text-gray-500 uppercase">Abrasives</span>
+                                    </td>
+                                    <td class="px-8 py-6 text-right">
+                                        <button
+                                            class="bg-red-50 text-red-600 px-4 py-2 rounded-lg font-bold text-xs hover:bg-red-600 hover:text-white transition">
+                                            <i class="fas fa-download mr-2"></i> PDF
+                                        </button>
+                                    </td>
+                                </tr>
+                                <tr class="hover:bg-gray-50 transition">
+                                    <td class="px-8 py-6">
+                                        <div class="flex items-center">
+                                            <i class="far fa-file-pdf text-red-600 mr-3 text-xl"></i>
+                                            <span class="font-bold text-pjBlue">Quaker Houghton HOCUT 795 - TDS</span>
+                                        </div>
+                                    </td>
+                                    <td class="px-8 py-6 text-gray-600">Quaker</td>
+                                    <td class="px-8 py-6"><span
+                                            class="bg-gray-100 text-[10px] font-bold px-2 py-1 rounded text-gray-500 uppercase">Metalworking</span>
+                                    </td>
+                                    <td class="px-8 py-6 text-right">
+                                        <button
+                                            class="bg-red-50 text-red-600 px-4 py-2 rounded-lg font-bold text-xs hover:bg-red-600 hover:text-white transition">
+                                            <i class="fas fa-download mr-2"></i> PDF
+                                        </button>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-pjBlue text-white pt-16 pb-8">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
+                <div>
+                    <h5 class="text-xl font-bold mb-6">PJ <span class="text-pjOrange">ENTERPRISE</span></h5>
+                    <p class="text-gray-400 mb-6 leading-relaxed">
+                        Authorized Industrial Distributor providing value-driven technical solutions to industries
+                        across India since 2007.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="#"
+                            class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-pjOrange transition"><i
+                                class="fab fa-linkedin-in"></i></a>
+                        <a href="#"
+                            class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-pjOrange transition"><i
+                                class="fab fa-facebook-f"></i></a>
+                    </div>
+                </div>
+                <div>
+                    <h5 class="text-lg font-bold mb-6">Quick Links</h5>
+                    <ul class="space-y-4 text-gray-400">
+                        <li><a href="index.html" class="hover:text-pjOrange transition">Home</a></li>
+                        <li><a href="about.html" class="hover:text-pjOrange transition">About Us</a></li>
+                        <li><a href="category.html" class="hover:text-pjOrange transition">Product Catalog</a></li>
+                        <li><a href="industry-solution.html" class="hover:text-pjOrange transition">Industries</a></li>
+                        <li><a href="contact.html" class="hover:text-pjOrange transition">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h5 class="text-lg font-bold mb-6">Our Principal Partners</h5>
+                    <ul class="space-y-4 text-gray-400 text-sm">
+                        <li>Shell Lubricants</li>
+                        <li>Tyrolit Abrasives</li>
+                        <li>Quaker Houghton</li>
+                        <li>EWAC Alloys</li>
+                        <li>GROZ Tools</li>
+                    </ul>
+                </div>
+                <div>
+                    <h5 class="text-lg font-bold mb-6">Contact Us</h5>
+                    <ul class="space-y-4 text-gray-400">
+                        <li class="flex items-start">
+                            <i class="fas fa-map-marker-alt text-pjOrange mt-1 mr-3"></i>
+                            <span>GIDC Makarpura, Vadodara, Gujarat, India</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-phone-alt text-pjOrange mr-3"></i>
+                            <span>+91 99798 56997</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-envelope text-pjOrange mr-3"></i>
+                            <span>info@pjenterprise.in</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="pt-8 border-t border-white/10 text-center text-gray-500 text-sm">
+                <p>&copy; 2026 PJ Enterprise. All Rights Reserved. | Designed with Industrial Precision.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+
+</html>

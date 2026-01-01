@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gear Manufacturing Solutions | PJ Enterprise</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        pjBlue: '#1B365D',
+                        pjOrange: '#F97316',
+                        pjNeutral: '#F3F4F6'
+                    },
+                }
+            }
+        }
+    </script>
+</head>
+
+<body class="bg-white">
+
+    <!-- Top Info Bar -->
+    <div class="bg-pjBlue text-white py-2 px-4 text-sm hidden md:block">
+        <div class="container mx-auto flex justify-between items-center">
+            <div class="flex items-center space-x-6">
+                <span><i class="fas fa-phone-alt text-pjOrange mr-2"></i>+91 99798 56997</span>
+                <span><i class="fas fa-map-marker-alt text-pjOrange mr-2"></i>GIDC Makarpura, Vadodara</span>
+            </div>
+            <div class="flex items-center space-x-4">
+                <a href="contact.html" class="hover:text-pjOrange transition">Technical Consultation</a>
+                <span class="text-gray-400">|</span>
+                <a href="resources.html" class="hover:text-pjOrange transition">Downloads</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Navigation -->
+    <header class="sticky top-0 z-50 glass-nav transition-all duration-300 py-4">
+        <nav class="container mx-auto px-4 flex justify-between items-center">
+            <div class="flex items-center">
+                <a href="index.html" class="text-2xl font-bold text-pjBlue">
+                    PJ<span class="text-pjOrange">ENTERPRISE</span>
+                </a>
+            </div>
+
+            <!-- Desktop Menu -->
+            <div class="hidden lg:flex items-center space-x-8 font-medium">
+                <a href="index.html" class="nav-link text-gray-600 hover:text-pjBlue">Home</a>
+                <a href="about.html" class="nav-link text-gray-600 hover:text-pjBlue">About Us</a>
+                <a href="category.html" class="nav-link text-gray-600 hover:text-pjBlue">Products</a>
+                <a href="industry-solution.html" class="nav-link text-gray-600 hover:text-pjBlue">Industries</a>
+                <a href="resources.html" class="nav-link text-gray-600 hover:text-pjBlue">Resources</a>
+                <a href="contact.html" class="nav-link text-gray-600 hover:text-pjBlue">Contact</a>
+            </div>
+
+            <div class="flex items-center space-x-4">
+                <a href="tel:+919979856997" class="md:hidden text-pjBlue text-xl">
+                    <i class="fas fa-phone-alt"></i>
+                </a>
+                <a href="contact.html"
+                    class="bg-pjOrange text-white px-6 py-2.5 rounded-md font-semibold hover:bg-orange-600 transition shadow-md whitespace-nowrap">
+                    Request a Quote
+                </a>
+                <button class="lg:hidden text-pjBlue text-2xl focus:outline-none">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Mobile Navigation Menu Overlay -->
+    <div id="mobile-menu"
+        class="fixed inset-0 z-[60] bg-pjBlue translate-x-full transition-transform duration-300 lg:hidden">
+        <div class="flex flex-col h-full p-8">
+            <div class="flex justify-between items-center mb-16">
+                <div class="text-2xl font-bold text-white">PJ<span class="text-pjOrange">ENTERPRISE</span></div>
+                <button id="close-mobile-menu" class="text-white text-3xl focus:outline-none">&times;</button>
+            </div>
+            <nav class="flex flex-col space-y-8 text-2xl font-bold text-white">
+                <a href="index.html" class="hover:text-pjOrange transition">Home</a>
+                <a href="about.html" class="hover:text-pjOrange transition">About Us</a>
+                <a href="category.html" class="hover:text-pjOrange transition">Products</a>
+                <a href="industry-solution.html" class="hover:text-pjOrange transition">Industries</a>
+                <a href="resources.html" class="hover:text-pjOrange transition">Resources</a>
+                <a href="contact.html" class="hover:text-pjOrange transition">Contact</a>
+            </nav>
+            <div class="mt-auto pb-10">
+                <p class="text-gray-400 text-sm mb-4">Urgent Inquiries:</p>
+                <a href="tel:+919979856997" class="text-pjOrange text-2xl font-bold">+91 99798 56997</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Problem/Solution Header -->
+    <section class="py-24 bg-pjBlue text-white relative">
+        <div class="container mx-auto px-4 relative z-10">
+            <div class="max-w-3xl">
+                <span class="text-pjOrange font-bold tracking-widest uppercase mb-4 block">Industry Spotlight: Gear
+                    Manufacturing</span>
+                <h1 class="text-4xl md:text-6xl font-bold mb-8 leading-tight">Reduce Gear Wear & Downtime with High-load
+                    Solutions.</h1>
+                <p class="text-xl text-gray-300 mb-10 leading-relaxed">High precision gear manufacturing requires
+                    extreme pressure lubrication and specialized cooling. Our technical team helps you select fluids
+                    that maintain accuracy and extend tool life.</p>
+                <a href="#consultation"
+                    class="bg-white text-pjBlue px-10 py-4 rounded-lg font-bold hover:bg-pjOrange hover:text-white transition inline-block">Request
+                    Industrial Audit</a>
+            </div>
+        </div>
+        <div class="absolute right-0 top-0 h-full w-1/3 opacity-30 hidden lg:block">
+            <img src="https://images.unsplash.com/photo-1518152006812-edab29b069ac?auto=format&fit=crop&q=80&w=800"
+                class="h-full w-full object-cover">
+        </div>
+    </section>
+
+    <!-- Application Grid -->
+    <section class="py-24">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-pjBlue mb-4">Focused Application Solutions</h2>
+                <div class="w-20 h-1.5 bg-pjOrange mx-auto"></div>
+            </div>
+            <div class="grid md:grid-cols-2 gap-8">
+                <div
+                    class="bg-pjNeutral p-10 rounded-2xl flex items-start group hover:bg-pjBlue hover:text-white transition duration-500">
+                    <div
+                        class="bg-white text-pjBlue w-16 h-16 rounded-xl flex items-center justify-center text-3xl shrink-0 mr-8 shadow-sm group-hover:bg-pjOrange group-hover:text-white transition">
+                        <i class="fas fa-cog"></i>
+                    </div>
+                    <div>
+                        <h4 class="text-xl font-bold mb-4">Open Gear Lubrication</h4>
+                        <p class="opacity-80">Specialized EP greases for large open gears in kilns and grinders,
+                            providing exceptional adhesion and film strength.</p>
+                    </div>
+                </div>
+                <div
+                    class="bg-pjNeutral p-10 rounded-2xl flex items-start group hover:bg-pjBlue hover:text-white transition duration-500">
+                    <div
+                        class="bg-white text-pjBlue w-16 h-16 rounded-xl flex items-center justify-center text-3xl shrink-0 mr-8 shadow-sm group-hover:bg-pjOrange group-hover:text-white transition">
+                        <i class="fas fa-temperature-low"></i>
+                    </div>
+                    <div>
+                        <h4 class="text-xl font-bold mb-4">Metal Cutting Coolants</h4>
+                        <p class="opacity-80">Soluble and neat oils designed for high-speed gear cutting operations,
+                            ensuring optimal surface finish.</p>
+                    </div>
+                </div>
+                <div
+                    class="bg-pjNeutral p-10 rounded-2xl flex items-start group hover:bg-pjBlue hover:text-white transition duration-500">
+                    <div
+                        class="bg-white text-pjBlue w-16 h-16 rounded-xl flex items-center justify-center text-3xl shrink-0 mr-8 shadow-sm group-hover:bg-pjOrange group-hover:text-white transition">
+                        <i class="fas fa-tools"></i>
+                    </div>
+                    <div>
+                        <h4 class="text-xl font-bold mb-4">Grinding Abrasives</h4>
+                        <p class="opacity-80">Tyrolit precision grinding wheels for gear teeth finishing, maintaining
+                            tolerance and heat dissipation.</p>
+                    </div>
+                </div>
+                <div
+                    class="bg-pjNeutral p-10 rounded-2xl flex items-start group hover:bg-pjBlue hover:text-white transition duration-500">
+                    <div
+                        class="bg-white text-pjBlue w-16 h-16 rounded-xl flex items-center justify-center text-3xl shrink-0 mr-8 shadow-sm group-hover:bg-pjOrange group-hover:text-white transition">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <div>
+                        <h4 class="text-xl font-bold mb-4">Corrosion Protection</h4>
+                        <p class="opacity-80">Short-term and long-term rust preventives for storage and transit of
+                            finished gear components.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Recommended Products Slider/Grid -->
+    <section class="py-24 bg-pjNeutral">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-pjBlue mb-12">Recommended for this Sector</h2>
+            <div class="grid md:grid-cols-4 gap-6">
+                <div class="bg-white p-6 rounded-xl shadow-sm hover:shadow-lg transition">
+                    <div class="h-40 bg-gray-50 rounded mb-4 flex items-center justify-center">
+                        <img src="https://images.unsplash.com/photo-1599708141690-d9da88bb1946?auto=format&fit=crop&q=80&w=200"
+                            class="h-24">
+                    </div>
+                    <h5 class="font-bold text-sm text-pjBlue mb-2">Shell Omala S4 WE</h5>
+                    <p class="text-[10px] text-gray-400 mb-4 uppercase font-bold tracking-tighter">Synthetic Gear Oil
+                    </p>
+                    <button
+                        class="w-full text-xs font-bold text-pjOrange border border-pjOrange py-2 rounded hover:bg-pjOrange hover:text-white transition">Specs</button>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-sm hover:shadow-lg transition">
+                    <div class="h-40 bg-gray-50 rounded mb-4 flex items-center justify-center">
+                        <img src="https://images.unsplash.com/photo-1599708141690-d9da88bb1946?auto=format&fit=crop&q=80&w=200"
+                            class="h-24">
+                    </div>
+                    <h5 class="font-bold text-sm text-pjBlue mb-2">Quakercut 012 ES</h5>
+                    <p class="text-[10px] text-gray-400 mb-4 uppercase font-bold tracking-tighter">Neat Cutting Oil</p>
+                    <button
+                        class="w-full text-xs font-bold text-pjOrange border border-pjOrange py-2 rounded hover:bg-pjOrange hover:text-white transition">Specs</button>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-sm hover:shadow-lg transition border-2 border-pjOrange/20">
+                    <div class="h-40 bg-gray-50 rounded mb-4 flex items-center justify-center">
+                        <img src="https://images.unsplash.com/photo-1599708141690-d9da88bb1946?auto=format&fit=crop&q=80&w=200"
+                            class="h-24">
+                    </div>
+                    <h5 class="font-bold text-sm text-pjBlue mb-2">Shell Gadus S3</h5>
+                    <p class="text-[10px] text-gray-400 mb-4 uppercase font-bold tracking-tighter">Synthetic Grease</p>
+                    <button
+                        class="w-full text-xs font-bold text-pjOrange border border-pjOrange py-2 rounded hover:bg-pjOrange hover:text-white transition">Specs</button>
+                </div>
+                <div class="bg-white p-6 rounded-xl shadow-sm hover:shadow-lg transition">
+                    <div class="h-40 bg-gray-50 rounded mb-4 flex items-center justify-center">
+                        <img src="https://images.unsplash.com/photo-1599708141690-d9da88bb1946?auto=format&fit=crop&q=80&w=200"
+                            class="h-24">
+                    </div>
+                    <h5 class="font-bold text-sm text-pjBlue mb-2">Tyrolit Mira 2</h5>
+                    <p class="text-[10px] text-gray-400 mb-4 uppercase font-bold tracking-tighter">Gear Grinding Wheel
+                    </p>
+                    <button
+                        class="w-full text-xs font-bold text-pjOrange border border-pjOrange py-2 rounded hover:bg-pjOrange hover:text-white transition">Specs</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Case Study Section -->
+    <section class="py-24 bg-white border-y border-gray-100">
+        <div class="container mx-auto px-4">
+            <div class="bg-pjBlue rounded-3xl overflow-hidden shadow-2xl flex flex-col lg:flex-row">
+                <div class="lg:w-1/2 p-12 lg:p-20 text-white flex flex-col justify-center">
+                    <span class="text-pjOrange font-bold mb-4">SUCCESS STORY</span>
+                    <h3 class="text-3xl md:text-4xl font-bold mb-8 italic">"Downtime Reduced by 28% in 6 Months."</h3>
+                    <p class="text-gray-300 text-lg mb-8">Implementing Shell Omala S4 WE at a major gear manufacturing
+                        plant in GIDC Makarpura resulted in significant temperature reduction and oil life extension.
+                    </p>
+                    <div class="flex items-center">
+                        <div class="w-12 h-12 bg-pjNeutral rounded-full mr-4"></div>
+                        <div>
+                            <p class="font-bold">Maintenance Head</p>
+                            <p class="text-sm opacity-60">Auto Components Ltd.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="lg:w-1/2 relative min-h-[400px]">
+                    <img src="https://images.unsplash.com/photo-1581093458791-9f3c3900df4b?auto=format&fit=crop&q=80&w=800"
+                        class="absolute inset-0 w-full h-full object-cover">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-pjBlue text-white pt-16 pb-8">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
+                <div>
+                    <h5 class="text-xl font-bold mb-6">PJ <span class="text-pjOrange">ENTERPRISE</span></h5>
+                    <p class="text-gray-400 mb-6 leading-relaxed">
+                        Authorized Industrial Distributor providing value-driven technical solutions to industries
+                        across India since 2007.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="#"
+                            class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-pjOrange transition"><i
+                                class="fab fa-linkedin-in"></i></a>
+                        <a href="#"
+                            class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-pjOrange transition"><i
+                                class="fab fa-facebook-f"></i></a>
+                    </div>
+                </div>
+                <div>
+                    <h5 class="text-lg font-bold mb-6">Quick Links</h5>
+                    <ul class="space-y-4 text-gray-400">
+                        <li><a href="index.html" class="hover:text-pjOrange transition">Home</a></li>
+                        <li><a href="about.html" class="hover:text-pjOrange transition">About Us</a></li>
+                        <li><a href="category.html" class="hover:text-pjOrange transition">Product Catalog</a></li>
+                        <li><a href="industry-solution.html" class="hover:text-pjOrange transition">Industries</a></li>
+                        <li><a href="contact.html" class="hover:text-pjOrange transition">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h5 class="text-lg font-bold mb-6">Our Principal Partners</h5>
+                    <ul class="space-y-4 text-gray-400 text-sm">
+                        <li>Shell Lubricants</li>
+                        <li>Tyrolit Abrasives</li>
+                        <li>Quaker Houghton</li>
+                        <li>EWAC Alloys</li>
+                        <li>GROZ Tools</li>
+                    </ul>
+                </div>
+                <div>
+                    <h5 class="text-lg font-bold mb-6">Contact Us</h5>
+                    <ul class="space-y-4 text-gray-400">
+                        <li class="flex items-start">
+                            <i class="fas fa-map-marker-alt text-pjOrange mt-1 mr-3"></i>
+                            <span>GIDC Makarpura, Vadodara, Gujarat, India</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-phone-alt text-pjOrange mr-3"></i>
+                            <span>+91 99798 56997</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-envelope text-pjOrange mr-3"></i>
+                            <span>info@pjenterprise.in</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="pt-8 border-t border-white/10 text-center text-gray-500 text-sm">
+                <p>&copy; 2026 PJ Enterprise. All Rights Reserved. | Designed with Industrial Precision.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+
+</html>

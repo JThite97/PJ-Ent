@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | PJ Enterprise - Industrial Solutions Vadodara</title>
+    <meta name="description"
+        content="Get in touch with PJ Enterprise for bulk orders, technical consultation, or industrial support in Vadodara.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        pjBlue: '#1B365D',
+                        pjOrange: '#F97316',
+                    },
+                }
+            }
+        }
+    </script>
+</head>
+
+<body class="bg-gray-50">
+
+    <!-- Duplicate Nav for consistency (In a real app, this would be a component) -->
+    <div class="bg-pjBlue text-white py-2 px-4 text-sm hidden md:block">
+        <div class="container mx-auto flex justify-between items-center">
+            <div class="flex items-center space-x-6">
+                <span><i class="fas fa-phone-alt text-pjOrange mr-2"></i>+91 99798 56997</span>
+                <span><i class="fas fa-map-marker-alt text-pjOrange mr-2"></i>GIDC Makarpura, Vadodara</span>
+            </div>
+            <div class="flex items-center space-x-4">
+                <a href="#" class="hover:text-pjOrange transition">Technical Consultation</a>
+                <span class="text-gray-400">|</span>
+                <a href="#" class="hover:text-pjOrange transition">Downloads</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Navigation -->
+    <header class="sticky top-0 z-50 glass-nav transition-all duration-300 py-4">
+        <nav class="container mx-auto px-4 flex justify-between items-center">
+            <div class="flex items-center">
+                <a href="index.html" class="text-2xl font-bold text-pjBlue">
+                    PJ<span class="text-pjOrange">ENTERPRISE</span>
+                </a>
+            </div>
+
+            <!-- Desktop Menu -->
+            <div class="hidden lg:flex items-center space-x-8 font-medium">
+                <a href="index.html" class="nav-link text-gray-600 hover:text-pjBlue">Home</a>
+                <a href="about.html" class="nav-link text-gray-600 hover:text-pjBlue">About Us</a>
+                <a href="category.html" class="nav-link text-gray-600 hover:text-pjBlue">Products</a>
+                <a href="industry-solution.html" class="nav-link text-gray-600 hover:text-pjBlue">Industries</a>
+                <a href="resources.html" class="nav-link text-gray-600 hover:text-pjBlue">Resources</a>
+                <a href="contact.html" class="nav-link text-gray-600 hover:text-pjBlue">Contact</a>
+            </div>
+
+            <div class="flex items-center space-x-4">
+                <a href="tel:+919979856997" class="md:hidden text-pjBlue text-xl">
+                    <i class="fas fa-phone-alt"></i>
+                </a>
+                <a href="contact.html"
+                    class="bg-pjOrange text-white px-6 py-2.5 rounded-md font-semibold hover:bg-orange-600 transition shadow-md whitespace-nowrap">
+                    Request a Quote
+                </a>
+                <button class="lg:hidden text-pjBlue text-2xl focus:outline-none">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Mobile Navigation Menu Overlay -->
+    <div id="mobile-menu"
+        class="fixed inset-0 z-[60] bg-pjBlue translate-x-full transition-transform duration-300 lg:hidden">
+        <div class="flex flex-col h-full p-8">
+            <div class="flex justify-between items-center mb-16">
+                <div class="text-2xl font-bold text-white">PJ<span class="text-pjOrange">ENTERPRISE</span></div>
+                <button id="close-mobile-menu" class="text-white text-3xl focus:outline-none">&times;</button>
+            </div>
+            <nav class="flex flex-col space-y-8 text-2xl font-bold text-white">
+                <a href="index.html" class="hover:text-pjOrange transition">Home</a>
+                <a href="about.html" class="hover:text-pjOrange transition">About Us</a>
+                <a href="category.html" class="hover:text-pjOrange transition">Products</a>
+                <a href="industry-solution.html" class="hover:text-pjOrange transition">Industries</a>
+                <a href="resources.html" class="hover:text-pjOrange transition">Resources</a>
+                <a href="contact.html" class="hover:text-pjOrange transition">Contact</a>
+            </nav>
+            <div class="mt-auto pb-10">
+                <p class="text-gray-400 text-sm mb-4">Urgent Inquiries:</p>
+                <a href="tel:+919979856997" class="text-pjOrange text-2xl font-bold">+91 99798 56997</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Page Header -->
+    <section class="bg-pjBlue py-20 text-white">
+        <div class="container mx-auto px-4 text-center">
+            <h1 class="text-4xl md:text-5xl font-bold mb-4">Contact Our Experts</h1>
+            <p class="text-xl text-gray-300 max-w-2xl mx-auto">Have a technical query or need a quote? Reach out to us
+                for specialized industrial consultation.</p>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <section class="py-24">
+        <div class="container mx-auto px-4">
+            <div class="grid lg:grid-cols-3 gap-12">
+
+                <!-- Contact Information & Address -->
+                <div class="lg:col-span-1 space-y-8">
+                    <div class="bg-white p-8 rounded-xl shadow-sm border border-gray-100">
+                        <h2 class="text-2xl font-bold text-pjBlue mb-6">Our Office</h2>
+                        <div class="space-y-6">
+                            <div class="flex items-start">
+                                <div
+                                    class="w-12 h-12 bg-pjBlue/10 rounded-full flex items-center justify-center text-pjBlue shrink-0 mr-4">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                </div>
+                                <div>
+                                    <h3 class="font-bold text-gray-900 mb-1">Address</h3>
+                                    <p class="text-gray-600 leading-relaxed">
+                                        113/7 GIDC Makarpura,<br>
+                                        Vadodara 390010,<br>
+                                        Gujarat, India
+                                    </p>
+                                </div>
+                            </div>
+
+                            <div class="flex items-start">
+                                <div
+                                    class="w-12 h-12 bg-pjBlue/10 rounded-full flex items-center justify-center text-pjBlue shrink-0 mr-4">
+                                    <i class="fas fa-phone-alt"></i>
+                                </div>
+                                <div>
+                                    <h3 class="font-bold text-gray-900 mb-1">Phone</h3>
+                                    <p class="text-gray-600">+91 99798 56997</p>
+                                    <p class="text-gray-600">+91 265 263 11XX</p>
+                                </div>
+                            </div>
+
+                            <div class="flex items-start">
+                                <div
+                                    class="w-12 h-12 bg-pjBlue/10 rounded-full flex items-center justify-center text-pjBlue shrink-0 mr-4">
+                                    <i class="fas fa-envelope"></i>
+                                </div>
+                                <div>
+                                    <h3 class="font-bold text-gray-900 mb-1">Email</h3>
+                                    <p class="text-gray-600">info@pjenterprise.in</p>
+                                    <p class="text-gray-600">sales@pjenterprise.in</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Business Hours Card -->
+                    <div class="bg-pj-blue p-8 rounded-xl shadow-lg text-white">
+                        <h2 class="text-xl font-bold mb-4">Business Hours</h2>
+                        <ul class="space-y-3">
+                            <li class="flex justify-between text-gray-300">
+                                <span>Mon - Sat:</span>
+                                <span>09:00 AM - 07:00 PM</span>
+                            </li>
+                            <li class="flex justify-between text-gray-300">
+                                <span>Sunday:</span>
+                                <span>Closed</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Inquiry Form -->
+                <div class="lg:col-span-2">
+                    <div class="bg-white p-10 rounded-xl shadow-sm border border-gray-100">
+                        <h2 class="text-3xl font-bold text-pjBlue mb-2">Send an Inquiry</h2>
+                        <p class="text-gray-500 mb-10">Complete the form below and our technical team will get back to
+                            you within 24 hours.</p>
+
+                        <form action="#" class="space-y-6">
+                            <div class="grid md:grid-cols-2 gap-6">
+                                <div>
+                                    <label class="block text-sm font-bold text-gray-700 mb-2" for="name">Full Name
+                                        *</label>
+                                    <input type="text" id="name" required
+                                        class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-pjBlue focus:border-pjBlue outline-none transition"
+                                        placeholder="John Doe">
+                                </div>
+                                <div>
+                                    <label class="block text-sm font-bold text-gray-700 mb-2" for="company">Company
+                                        Name</label>
+                                    <input type="text" id="company"
+                                        class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-pjBlue focus:border-pjBlue outline-none transition"
+                                        placeholder="Industrial Corp Ltd.">
+                                </div>
+                            </div>
+
+                            <div class="grid md:grid-cols-2 gap-6">
+                                <div>
+                                    <label class="block text-sm font-bold text-gray-700 mb-2" for="email">Email Address
+                                        *</label>
+                                    <input type="email" id="email" required
+                                        class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-pjBlue focus:border-pjBlue outline-none transition"
+                                        placeholder="john@company.com">
+                                </div>
+                                <div>
+                                    <label class="block text-sm font-bold text-gray-700 mb-2" for="phone">Phone Number
+                                        *</label>
+                                    <input type="tel" id="phone" required
+                                        class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-pjBlue focus:border-pjBlue outline-none transition"
+                                        placeholder="+91 98765 43210">
+                                </div>
+                            </div>
+
+                            <div>
+                                <label class="block text-sm font-bold text-gray-700 mb-2" for="inquiry-type">Inquiry
+                                    Type *</label>
+                                <select id="inquiry-type" required
+                                    class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-pjBlue focus:border-pjBlue outline-none transition bg-white">
+                                    <option value="" disabled selected>Select an option</option>
+                                    <option value="bulk_order">Bulk Order / RFQ</option>
+                                    <option value="technical">Technical Consultation</option>
+                                    <option value="support">Existing Customer Support</option>
+                                    <option value="other">Other</option>
+                                </select>
+                            </div>
+
+                            <div>
+                                <label class="block text-sm font-bold text-gray-700 mb-2" for="message">Your
+                                    Message</label>
+                                <textarea id="message" rows="5"
+                                    class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-pjBlue focus:border-pjBlue outline-none transition"
+                                    placeholder="Tell us about your requirements..."></textarea>
+                            </div>
+
+                            <div class="pt-4">
+                                <button type="submit"
+                                    class="w-full md:w-auto bg-pjOrange text-white px-10 py-4 rounded-lg font-bold hover:bg-orange-600 transition shadow-lg flex items-center justify-center">
+                                    Submit Inquiry <i class="fas fa-paper-plane ml-3"></i>
+                                </button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Map Section -->
+    <section class="h-[450px] bg-gray-200 relative">
+        <!-- Placeholder for Google Map -->
+        <div class="absolute inset-0 flex items-center justify-center text-gray-500">
+            <div class="text-center">
+                <i class="fas fa-map-marked-alt text-5xl mb-4"></i>
+                <p class="font-bold">Interactive Google Map Placeholder</p>
+                <p class="text-sm">Location: GIDC Makarpura, Vadodara</p>
+            </div>
+        </div>
+        <!-- Mock Map Background Image -->
+        <img src="https://images.unsplash.com/photo-1524661135-423995f22d0b?auto=format&fit=crop&q=80&w=2000" alt="Map"
+            class="w-full h-full object-cover opacity-30 grayscale">
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-pjBlue text-white pt-16 pb-8">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
+                <div>
+                    <h5 class="text-xl font-bold mb-6">PJ <span class="text-pjOrange">ENTERPRISE</span></h5>
+                    <p class="text-gray-400 mb-6 leading-relaxed">
+                        Authorized Industrial Distributor providing value-driven technical solutions to industries
+                        across India since 2007.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="#"
+                            class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-pjOrange transition"><i
+                                class="fab fa-linkedin-in"></i></a>
+                        <a href="#"
+                            class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-pjOrange transition"><i
+                                class="fab fa-facebook-f"></i></a>
+                    </div>
+                </div>
+                <div>
+                    <h5 class="text-lg font-bold mb-6">Quick Links</h5>
+                    <ul class="space-y-4 text-gray-400">
+                        <li><a href="index.html" class="hover:text-pjOrange transition">Home</a></li>
+                        <li><a href="about.html" class="hover:text-pjOrange transition">About Us</a></li>
+                        <li><a href="category.html" class="hover:text-pjOrange transition">Product Catalog</a></li>
+                        <li><a href="industry-solution.html" class="hover:text-pjOrange transition">Industries</a></li>
+                        <li><a href="contact.html" class="hover:text-pjOrange transition">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h5 class="text-lg font-bold mb-6">Our Principal Partners</h5>
+                    <ul class="space-y-4 text-gray-400 text-sm">
+                        <li>Shell Lubricants</li>
+                        <li>Tyrolit Abrasives</li>
+                        <li>Quaker Houghton</li>
+                        <li>EWAC Alloys</li>
+                        <li>GROZ Tools</li>
+                    </ul>
+                </div>
+                <div>
+                    <h5 class="text-lg font-bold mb-6">Contact Us</h5>
+                    <ul class="space-y-4 text-gray-400">
+                        <li class="flex items-start">
+                            <i class="fas fa-map-marker-alt text-pjOrange mt-1 mr-3"></i>
+                            <span>GIDC Makarpura, Vadodara, Gujarat, India</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-phone-alt text-pjOrange mr-3"></i>
+                            <span>+91 99798 56997</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-envelope text-pjOrange mr-3"></i>
+                            <span>info@pjenterprise.in</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="pt-8 border-t border-white/10 text-center text-gray-500 text-sm">
+                <p>&copy; 2026 PJ Enterprise. All Rights Reserved. | Designed with Industrial Precision.</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+
+</html>
